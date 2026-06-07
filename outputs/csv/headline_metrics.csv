@@ -1,0 +1,2 @@
+demand_RMSE,demand_MAE,demand_R2,revenue_gain_pct,util_before,util_after,offpeak_uplift_pct,elasticity,avg_wait_reduction,pricing_efficiency_improvement_pct,best_policy
+0.0386681948500318,0.02374001300934545,0.9506655905485056,5.772043470283715,0.28813880681991577,0.2838953768875766,3.149238667273294,-0.3885195428988114,5.262789508667243,1.2145621173773158,aggressive

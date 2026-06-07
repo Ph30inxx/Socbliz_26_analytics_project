@@ -1,0 +1,2 @@
+best_policy,best_policy_value,avg_wait_reduction,avg_response_rate,early_pricing_efficiency,final_pricing_efficiency,early_epoch_reward,final_epoch_reward,n_episodes,n_epochs,efficiency_improvement_pct
+aggressive,2.8412066950728296,5.262789508667243,-0.4008527122456494,0.9304253385356267,0.9417259322279601,2.550925276869525,2.7370920206034506,48,8,1.2145621173773158

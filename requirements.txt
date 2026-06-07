@@ -1,0 +1,11 @@
+# Core (available via system site-packages or pip)
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.1
+matplotlib>=3.5
+openpyxl>=3.0
+# Stronger tabular model for the Demand Prediction Agent (optional;
+# falls back to sklearn HistGradientBoostingRegressor if absent)
+xgboost>=1.7
+# Optional nicer styling (code falls back to matplotlib if absent)
+seaborn>=0.12

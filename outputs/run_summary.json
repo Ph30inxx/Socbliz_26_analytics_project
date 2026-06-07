@@ -1,0 +1,74 @@
+{
+  "urbanev": {
+    "dataset": "UrbanEV (Shenzhen)",
+    "assumptions": [
+      "Occupancy/volume/duration NaNs treated as 0 (no activity); price gaps forward/back-filled within zone (tariffs are sticky).",
+      "5-min -> hourly: occupancy/price averaged (levels), volume/duration summed (flows)."
+    ],
+    "raw_5min_rows": 2134080,
+    "hourly_rows": 177840,
+    "n_zones": 247,
+    "date_range": [
+      "2022-06-19 00:00:00",
+      "2022-07-18 23:00:00"
+    ]
+  },
+  "acn": {
+    "dataset": "ACN-Data (Caltech)",
+    "assumptions": [
+      "Dropped sessions with non-positive or >72h duration as data errors."
+    ],
+    "raw_rows": 16304,
+    "valid_sessions": 14999,
+    "dropped_bad_duration": 21,
+    "n_stations": 54,
+    "date_range": [
+      "2018-04-25 04:08:04-07:00",
+      "2018-12-15 19:01:46-08:00"
+    ]
+  },
+  "eda": {
+    "share_congested": 0.00915429599640126,
+    "share_underused": 0.6114878542510122
+  },
+  "demand": {
+    "RMSE": 0.0386681948500318,
+    "MAE": 0.02374001300934545,
+    "R2": 0.9506655905485056,
+    "model": "XGBoost",
+    "n_train": 137579,
+    "n_test": 34333,
+    "split_cutoff": "2022-07-13 04:00:00"
+  },
+  "tariff": {
+    "elasticity": -0.3885195428988114,
+    "revenue_gain_pct": 5.772043470283715,
+    "util_before": 0.28813880681991577,
+    "util_after": 0.2838953768875766,
+    "peak_util_before": 0.8731731176376343,
+    "peak_util_after": 0.7639055106805136,
+    "offpeak_uplift_pct": 3.149238667273294,
+    "share_surged": 0.006000058252992747,
+    "share_discounted": 0.5923164302566044,
+    "baseline_price_inr_per_kwh": 15.0
+  },
+  "monitoring": {
+    "best_policy": "aggressive",
+    "best_policy_value": 2.8412066950728296,
+    "avg_wait_reduction": 5.262789508667243,
+    "avg_response_rate": -0.4008527122456494,
+    "early_pricing_efficiency": 0.9304253385356267,
+    "final_pricing_efficiency": 0.9417259322279601,
+    "early_epoch_reward": 2.550925276869525,
+    "final_epoch_reward": 2.7370920206034506,
+    "n_episodes": 48,
+    "n_epochs": 8,
+    "policy_pulls": {
+      "conservative": 4,
+      "moderate": 4,
+      "aggressive": 37,
+      "discount-tilt": 3
+    },
+    "efficiency_improvement_pct": 1.2145621173773158
+  }
+}
